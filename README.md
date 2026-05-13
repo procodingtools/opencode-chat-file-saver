@@ -25,7 +25,7 @@ cp dist/index.js ~/.opencode/plugins/file-saver.js
 Or install locally into your OpenCode config directory:
 
 ```bash
-npm install ./opencode-chat-file-saver --save
+npm install ./opencode-chat-file-saver
 ```
 
 ## Where files go
